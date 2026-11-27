@@ -15,7 +15,7 @@ meta_description: Talk to us about IT consulting, Software development, Cloud mi
                     <h4><strong>Email: </strong> <br>
                         sales@centrisign.africa<br>
                         info@centrisign.africa<br></h4>
-                    <h4><strong>Phone: </strong> +254 727 357 218<br></h4>
+                    <!-- <h4><strong>Phone: </strong> +254 727 357 218<br></h4> -->
                 </div>
                 <div class="uk-width-1-2">
                     <div class="mapouter"><div class="gmap_canvas">
